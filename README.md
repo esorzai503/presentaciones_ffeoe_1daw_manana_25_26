@@ -1,4 +1,4 @@
-# Vídeo de Prácticas Duale - Viewnext
+# Vídeo de Prácticas Duales - Viewnext
 [👉 Enlace a Google Drive Aquí 👈](https://drive.google.com/drive/folders/1_ZuKe6q0XtC71pCZF-okSpcclTMnKYm3?usp=drive_link)
 ---
 
